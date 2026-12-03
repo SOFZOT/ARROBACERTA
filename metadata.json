@@ -1,0 +1,6 @@
+{
+  "name": "BovAnalytics - Inteligência Preditiva Pecuária & Arquitetura",
+  "description": "Plataforma preditiva para preços de boi gordo e boi magro, com simulação de cenários What-If, IA explicável (SHAP), monitor de pastagem via satélite (NDVI), termômetro de risco e arquitetura técnica completa de dados e MLOps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
